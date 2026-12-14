@@ -1,0 +1,63 @@
+/* M6 notifications module styles (prefix ntf-). */
+.ntf-badge {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 20px; height: 20px; padding: 0 6px; margin-left: 8px;
+  border-radius: 10px; background: #d93025; color: #fff; font-size: 12px; font-weight: 700; line-height: 1;
+}
+.ntf-page { max-width: 1100px; }
+.ntf-page__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.ntf-page__head h1 { margin: 0 0 8px; font-size: 22px; }
+.ntf-page__actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 8px 0; }
+.ntf-subhead { font-size: 15px; margin: 16px 0 8px; color: #44505f; }
+.ntf-hint { color: #5d6a7a; font-size: 13px; }
+.ntf-empty { padding: 24px; text-align: center; color: #5d6a7a; background: #fff; border: 1px dashed #c9d2dd; border-radius: 8px; }
+.ntf-error { color: #b3261e; background: #fdecea; border-radius: 6px; padding: 8px 10px; margin: 8px 0; }
+.ntf-info { color: #1d4f91; background: #e8f0fe; border-radius: 6px; padding: 8px 10px; margin: 8px 0; }
+.ntf-toggle { font-size: 13px; display: inline-flex; gap: 6px; align-items: center; }
+
+.ntf-btn {
+  border: 1px solid #b8c3d1; background: #fff; color: #1b2430; border-radius: 6px;
+  padding: 8px 14px; font-size: 14px; cursor: pointer; min-height: 40px;
+}
+.ntf-btn:hover:not(:disabled) { background: #f0f4f8; }
+.ntf-btn:disabled { opacity: 0.6; cursor: default; }
+.ntf-btn--primary { background: #1f3a5f; border-color: #1f3a5f; color: #fff; }
+.ntf-btn--primary:hover:not(:disabled) { background: #2f5585; }
+
+.ntf-alert-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.ntf-alert {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  background: #fff; border: 1px solid #e3e8ee; border-left: 5px solid #d93025; border-radius: 8px; padding: 12px 14px;
+}
+.ntf-alert--acknowledged { border-left-color: #f29900; }
+.ntf-alert--resolved { border-left-color: #8a97a8; opacity: 0.8; }
+.ntf-alert__main { flex: 1; min-width: 220px; }
+.ntf-alert__title { font-weight: 700; font-size: 15px; }
+.ntf-alert__flag { color: #d93025; margin-right: 6px; }
+.ntf-alert__meta { display: flex; gap: 12px; flex-wrap: wrap; font-size: 13px; color: #44505f; margin-top: 4px; }
+.ntf-alert__meta strong { color: #b3261e; }
+.ntf-alert__status { font-size: 13px; color: #5d6a7a; margin-top: 4px; }
+
+.ntf-banner { background: #fdecea; border: 1px solid #f5b5ae; border-radius: 8px; padding: 10px 12px; margin-bottom: 12px; }
+.ntf-banner__head { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 8px; color: #8c1d18; flex-wrap: wrap; }
+
+.ntf-table { width: 100%; border-collapse: collapse; background: #fff; font-size: 13px; margin-top: 8px; }
+.ntf-table th, .ntf-table td { text-align: left; padding: 8px; border-bottom: 1px solid #e3e8ee; vertical-align: top; }
+.ntf-table th { background: #f0f4f8; font-weight: 600; }
+.ntf-table tbody tr { cursor: default; }
+.ntf-outbox .ntf-table tbody tr { cursor: pointer; }
+.ntf-table tr.is-selected td { background: #e8f0fe; }
+.ntf-mono { font-family: ui-monospace, Consolas, monospace; font-size: 12px; }
+
+.ntf-chip { display: inline-block; padding: 2px 8px; border-radius: 10px; background: #e3e8ee; font-size: 12px; margin: 0 4px 4px 0; }
+.ntf-chip--sent, .ntf-chip--success, .ntf-chip--dispatched { background: #e6f4ea; color: #137333; }
+.ntf-chip--pending, .ntf-chip--sending, .ntf-chip--running, .ntf-chip--partial { background: #fef7e0; color: #8a5a00; }
+.ntf-chip--failed, .ntf-chip--dead { background: #fdecea; color: #b3261e; }
+.ntf-chip--suppressed, .ntf-chip--skipped { background: #eceff1; color: #5d6a7a; }
+.ntf-stats { display: flex; gap: 32px; flex-wrap: wrap; }
+
+.ntf-outbox { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 16px; align-items: start; }
+.ntf-preview { background: #fff; border: 1px solid #e3e8ee; border-radius: 8px; padding: 12px 14px; position: sticky; top: 12px; }
+.ntf-preview h2 { font-size: 16px; margin: 0 0 4px; }
+.ntf-preview pre { white-space: pre-wrap; word-break: break-word; font-size: 13px; }
+@media (max-width: 800px) { .ntf-outbox { grid-template-columns: 1fr; } }

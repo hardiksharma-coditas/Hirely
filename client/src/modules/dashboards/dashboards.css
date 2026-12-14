@@ -1,0 +1,133 @@
+/* M7 dashboards — page-specific styles (the design system lives in app/app.css). */
+.dash-gap {
+  margin-bottom: var(--space-4);
+}
+.dash-section-title {
+  font-size: var(--text-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-2);
+}
+.dash-subtitle {
+  margin: var(--space-4) 0 var(--space-2);
+  font-size: 0.95rem;
+}
+.dash-small {
+  font-size: 12px;
+}
+.dash-nowrap {
+  white-space: nowrap;
+}
+.dash-mono {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.dash-pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+.dash-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.dash-check select {
+  width: auto;
+  min-height: 30px;
+  padding: 3px 8px;
+}
+.dash-datenav {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.dash-datenav input[type='date'] {
+  width: auto;
+  min-height: 30px;
+  padding: 3px 8px;
+}
+.dash-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-3);
+}
+.dash-summary strong {
+  color: var(--color-text);
+}
+.dash-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.dash-list li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: 6px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+.dash-list li:last-child {
+  border-bottom: 0;
+}
+.dash-stale {
+  color: #9a5b00;
+  font-weight: 600;
+}
+.dash-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--space-3);
+  align-items: start;
+}
+.dash-filters > * + * {
+  margin-top: 0;
+}
+.dash-filters__actions {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+.dash-quick {
+  display: inline-flex;
+  gap: 4px;
+  margin-right: auto;
+}
+.dash-linkbtn {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--color-accent);
+  text-decoration: underline;
+  cursor: pointer;
+  text-align: left;
+}
+.dash-compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+.dash-compare figure {
+  margin: 0;
+}
+.dash-compare figcaption {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  margin-bottom: var(--space-1);
+}
+@media (max-width: 599.98px) {
+  .dash-compare {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

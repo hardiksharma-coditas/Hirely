@@ -1,0 +1,104 @@
+/* M1 screens (login, password, users, settings). Uses the M7 design tokens. */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4, 16px);
+  background: var(--color-bg, #f4f6f9);
+}
+.auth-card {
+  width: 100%;
+  max-width: 380px;
+  background: var(--color-surface, #fff);
+  border: 1px solid var(--color-border, #d9e0e8);
+  border-radius: var(--radius-lg, 12px);
+  box-shadow: var(--shadow, none);
+  padding: var(--space-6, 32px) var(--space-5, 24px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3, 12px);
+}
+.auth-card h1 {
+  margin: 0;
+}
+.auth-card__brand {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--color-primary, #1f3a5f);
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.auth-card__submit {
+  width: 100%;
+  min-height: 44px;
+  justify-content: center;
+}
+.auth-card__help {
+  font-size: var(--text-sm, 0.8125rem);
+  margin: 0;
+}
+.auth-narrow {
+  max-width: 560px;
+}
+.auth-wide {
+  max-width: 1100px;
+}
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3, 12px);
+}
+.auth-form__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+  margin-top: var(--space-2, 8px);
+}
+.auth-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+  align-items: flex-end;
+  margin-bottom: var(--space-3, 12px);
+}
+.auth-filters > * {
+  flex: 1 1 160px;
+  max-width: 260px;
+}
+.auth-pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2, 8px);
+  margin-top: var(--space-3, 12px);
+  flex-wrap: wrap;
+}
+.auth-secret {
+  display: flex;
+  gap: var(--space-2, 8px);
+  align-items: center;
+  flex-wrap: wrap;
+}
+.auth-secret code {
+  font-size: 1.1rem;
+  padding: 6px 10px;
+  background: var(--color-surface-2, #f8fafc);
+  border: 1px dashed var(--color-border-strong, #b8c3cf);
+  border-radius: var(--radius-sm, 4px);
+  user-select: all;
+  word-break: break-all;
+}
+.auth-checkbox {
+  display: flex;
+  gap: var(--space-2, 8px);
+  align-items: center;
+}
+.auth-rounds {
+  margin: var(--space-2, 8px) 0 0;
+  padding-left: 1.2em;
+}

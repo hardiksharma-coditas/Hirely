@@ -1,0 +1,18 @@
+# Usage:
+#   cp .env.docker.example .env.docker   # then fill in the four keys (see file)
+#   docker compose up -d --build
+#   docker compose exec app npx tsx server/src/scripts/seed.ts   # first run only: demo users
+#   open http://localhost:8080
+services:
+  app:
+    build: .
+    image: interview-campus-security:latest
+    restart: unless-stopped
+    env_file: .env.docker
+    ports:
+      - "8080:3001"
+    volumes:
+      - appdata:/var/lib/app   # SQLite DB + encrypted photo/ID files persist here
+
+volumes:
+  appdata:
